@@ -3,8 +3,6 @@
 print('*** Début du MAIN - Mardi 4 août ***')
 
 #import d1
-import d13
-
 
 print('*** Fin du MAIN ***')
 print()
