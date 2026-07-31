@@ -1,3 +1,2 @@
-2026/07/15-21:45:50.735 f80 Reusing MANIFEST /home/runner/workspace/selenium-profile/Default/Extension Rules/MANIFEST-000001
-2026/07/15-21:45:50.735 f80 Recovering log #3
-2026/07/15-21:45:50.735 f80 Reusing old log /home/runner/workspace/selenium-profile/Default/Extension Rules/000003.log 
+2026/07/31-00:43:54.209 5ef Creating DB /home/runner/workspace/selenium-profile/Default/Extension Rules since it was missing.
+2026/07/31-00:43:54.335 5ef Reusing MANIFEST /home/runner/workspace/selenium-profile/Default/Extension Rules/MANIFEST-000001
