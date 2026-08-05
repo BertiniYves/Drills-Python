@@ -6,7 +6,7 @@ import time
 debut = time.time()
 while True:
     time.sleep(0.2)
-    print("en cours...")
+    print('en cours...')
     if time.time() - debut > 2:
         break
 
