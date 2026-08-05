@@ -2,7 +2,7 @@
 
 print('*** Début du MAIN - Mardi 4 août ***')
 
-#import d1
+# import d1
 
 print('*** Fin du MAIN ***')
 print()

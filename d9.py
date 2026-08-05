@@ -1,9 +1,9 @@
 print('****** Début du N°9 ******')
 print()
 
-poste = "Présidente du conseil d'administration"
+poste = 'Présidente du conseil d\'administration'
 
-if poste != "":
+if poste != '' :
     print(f'Poste renseigné : {poste}')
 else:
     print('Poste non renseigné')
